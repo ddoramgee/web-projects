@@ -1,6 +1,6 @@
 # web-projects
 
-[![codecov](https://codecov.io/gh/siluat/web-projects/graph/badge.svg?token=ML9T466TEB)](https://codecov.io/gh/siluat/web-projects)
+[![codecov](https://codecov.io/gh/ddoramgee/web-projects/graph/badge.svg?token=ML9T466TEB)](https://codecov.io/gh/ddoramgee/web-projects)
 
 Collection of my personal web projects.
 
@@ -25,10 +25,10 @@ Collection of my personal web projects.
 | [noumenon-gleaner](./packages/noumenon-gleaner/) | Data extraction tool for Noumenon project (Rust CLI). | |
 | [noumenon-librarian](./packages/noumenon-librarian/) | Data pipeline orchestrator for Noumenon project. | |
 
-[codecov]: https://codecov.io/gh/siluat/web-projects
-[ui-craft-badge]: https://codecov.io/gh/siluat/web-projects/graph/badge.svg?token=ML9T466TEB&component=ui-craft
-[lib-badge]: https://codecov.io/gh/siluat/web-projects/graph/badge.svg?token=ML9T466TEB&component=color-contrast
-[cli-badge]: https://codecov.io/gh/siluat/web-projects/graph/badge.svg?token=ML9T466TEB&component=color-contrast-cli
+[codecov]: https://codecov.io/gh/ddoramgee/web-projects
+[ui-craft-badge]: https://codecov.io/gh/ddoramgee/web-projects/graph/badge.svg?token=ML9T466TEB&component=ui-craft
+[lib-badge]: https://codecov.io/gh/ddoramgee/web-projects/graph/badge.svg?token=ML9T466TEB&component=color-contrast
+[cli-badge]: https://codecov.io/gh/ddoramgee/web-projects/graph/badge.svg?token=ML9T466TEB&component=color-contrast-cli
 
 ### Playgrounds
 
