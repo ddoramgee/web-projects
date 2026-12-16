@@ -5,5 +5,5 @@ export const baseOptions: BaseLayoutProps = {
     title: 'ccr',
   },
   githubUrl:
-    'https://github.com/siluat/web-projects/tree/main/packages/color-contrast-cli',
+    'https://github.com/ddoramgee/web-projects/tree/main/packages/color-contrast-cli',
 };
