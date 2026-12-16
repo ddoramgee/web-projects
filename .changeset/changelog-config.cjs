@@ -1,6 +1,6 @@
 const github = require('@changesets/changelog-github');
 
-const owner = 'siluat';
+const owner = 'ddoramgee';
 const pattern = new RegExp(
   `\\s*Thanks \\[@${owner}\\]\\(https://github\\.com/${owner}\\)!`,
 );
