@@ -7,7 +7,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/siluat/web-projects.git"
+    "url": "git+https://github.com/ddoramgee/web-projects.git"
   },
   "scripts": {
     "prepare": "lefthook install",
