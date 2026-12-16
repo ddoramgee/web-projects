@@ -6,10 +6,10 @@
   "author": "Kang Myunggil",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/siluat/web-projects.git",
+    "url": "git+https://github.com/ddoramgee/web-projects.git",
     "directory": "packages/color-contrast-cli"
   },
-  "homepage": "https://github.com/siluat/web-projects/tree/main/packages/color-contrast-cli#readme",
+  "homepage": "https://github.com/ddoramgee/web-projects/tree/main/packages/color-contrast-cli#readme",
   "bugs": {
     "url": "https://github.com/siluat/web-projects/issues"
   },
